@@ -2,7 +2,7 @@
 
 **Paper:** *Neuro-Ensemble Distillation: A Cross-Domain Framework for Stabilizing Biocomputing with Cultured Neurons*  
 **Author:** Stefan Beierle (Independent Researcher)  
-**Zenodo DOI:** (auto-generated after upload)  
+**Zenodo DOI:** https://zenodo.org/records/17259126
 
 ---
 
