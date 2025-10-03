@@ -1,4 +1,4 @@
-# 🧠 Neuro-Ensemble Distillation (NED)
+# Neuro-Ensemble Distillation (NED): A Cortical Labs–Inspired Framework for Stabilizing Biocomputing with Cultured Neurons
 
 **Paper:** *Neuro-Ensemble Distillation: A Cross-Domain Framework for Stabilizing Biocomputing with Cultured Neurons*  
 **Author:** Stefan Beierle (Independent Researcher)  
